@@ -1,0 +1,3 @@
+<div class="modal fade" id="del" tabindex="-1" aria-labelledby="delT" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><form method="post" class="modal-content" style="border-radius:var(--r-lg)" data-delete-form data-saving><?= csrf_field() ?>
+<div class="modal-body p-4"><div class="pos-thumb t5 mb-3"><i class="bi bi-trash"></i></div><h2 id="delT" class="mb-2">Delete <span id="delName"></span>?</h2><p class="text-muted mb-0">This cannot be undone. Records linked to sales cannot be deleted.</p></div>
+<div class="modal-footer border-0 pt-0"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button><button type="submit" class="btn btn-danger" disabled>Delete</button></div></form></div></div>

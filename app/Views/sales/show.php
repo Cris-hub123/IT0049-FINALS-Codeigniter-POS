@@ -1,0 +1,5 @@
+<?= $this->extend('layouts/main') ?>
+<?= $this->section('content') ?>
+<section><div class="pos-page-head"><div><h1>Transaction #<?= (int) $sale['id'] ?></h1><p class="text-muted mb-0"><?= esc(pos_date($sale['created_at'])) ?> · Asia/Manila</p></div><div class="d-flex gap-2"><a class="btn btn-outline-secondary" href="<?= site_url('sales') ?>">Sales history</a><a class="btn btn-primary" href="<?= site_url('sales/new') ?>">Record another sale</a></div></div>
+<div class="pos-card pos-form"><div class="pos-card-head"><h2>Transaction details</h2></div><div class="pos-card-body"><dl class="pos-dl"><dt>Product</dt><dd><?= esc($sale['product_name']) ?></dd><dt>Customer</dt><dd><?= esc($sale['customer_name'] ?? 'No customer') ?></dd><dt>Staff member</dt><dd><?= esc($sale['staff_name']) ?></dd><dt>Quantity</dt><dd><?= (int) $sale['quantity'] ?></dd></dl><div class="pos-total" style="flex-wrap:wrap;gap:.5rem"><span>Total recorded</span><span class="amt" <?= mb_strlen(pos_money($sale['total_price'])) > 11 ? 'style="font-size:1.25rem"' : '' ?>><?= pos_money($sale['total_price']) ?></span></div></div></div></section>
+<?= $this->endSection() ?>
