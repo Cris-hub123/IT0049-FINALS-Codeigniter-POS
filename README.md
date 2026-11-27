@@ -27,7 +27,7 @@ Open `http://localhost/phpmyadmin` and create `pos_system_db`
 
 ## D. Access Corner POS
 
-`http://localhost/cadag/POS-Project/`
+`https://cornerpossystem.ifree.page/login`
 
 Guests are redirected to login. Sign in using your provisioned staff account.
 
